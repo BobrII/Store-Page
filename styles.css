@@ -1,0 +1,174 @@
+*{
+  box-sizing:border-box;
+  scroll-behavior: smooth;
+}
+
+body{
+  background-color:white;
+  margin:0;
+  font-family:sans-serif;
+}
+#header{
+  display:flex;
+  justify-content:space-between;
+  height:100px;
+  width:100%;
+  position:fixed;
+  top:0;
+  background-color:white;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-left:30px;
+  height:100px;
+  width:22%;
+}
+#main-sentence{
+  color:rgb(176, 134, 6);
+}
+#header-img{
+ height:100px;
+ width:auto;
+}
+#nav-bar{
+  height:100px;
+  width:40%;
+  padding-right:50px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  
+}
+#logo-text{
+  color:grey;
+}
+#nav-bar a{
+  font-size:18px;
+  font-weight:600;
+  text-decoration:none;
+  color:grey;
+}
+main{
+  display:block;
+  width:60%;
+  height:auto;
+  margin:100px auto 0 auto;
+}
+.sec-form{
+  text-align:center;
+}
+#form{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:center;
+}
+#email{
+  width:230px;
+  padding:10px;
+  font-size:15px;
+  border-radius:5px;
+  border:1px solid rgb(176, 134, 6);
+  text-align:center; 
+}
+#submit{
+  height:30px;
+  width:150px;
+  border:0;
+  border-radius:5px;
+  background-color:rgb(176, 134, 6);
+  font-weight:600;
+
+}
+.title{
+  margin-top:50px;
+  color:rgb(176, 134, 6);
+}
+.text{
+  font-size: 18px;
+  
+}
+.yt-video{
+  display:block;
+  margin:50px auto 0 auto;
+}
+#pricing-about{
+  display:flex;
+  justify-content:space-between;
+  margin-top:50px;
+}
+.price{
+  width:250px;
+  height:280px;
+  border: 1px solid rgb(176, 134, 6);
+  background-color:white;
+}
+.price-title{
+  height:40px;
+  width:100%;
+  background-color:rgb(215, 215, 215);
+}
+
+.price-title p{
+  text-align:center;
+  margin-top:0;
+  padding-top:10px;
+  font-weight:600;
+  font-size:19px;
+}
+#price-about{
+  text-align:center;
+  font-weight:600;
+  font-size:24px;
+  color:rgb(176, 134, 6);
+}
+#price-text{
+  font-size:17px;
+  text-align:center;
+}
+.price-button{
+  display:block;
+  width:120px;
+  height:30px;
+  border: 0;
+  background-color:rgb(176, 134, 6);
+  border-radius:4px;
+  margin: 0 auto;
+  font-weight:600;
+}
+footer{
+  margin-top:20px;
+  height:80px;
+  width:100%;
+  background-color:rgb(215, 215, 215);
+  display:flex;
+  justify-content:end;
+}
+.footer-text{
+  padding:10px;
+}
+.footer-text a{
+   text-decoration:none;
+   color:black;
+}
+
+@media(max-width:720px){
+  #pricing-about{
+    display:flex;
+    flex-direction: column;
+    margin-bottom:20px;
+    align-items: center;
+  } 
+  #nav-bar{
+    display:none;
+  }
+  .price{
+    margin-top:20px;
+  }
+  .yt-video{
+    width:300px;
+    height:200; 
+  }
+}
